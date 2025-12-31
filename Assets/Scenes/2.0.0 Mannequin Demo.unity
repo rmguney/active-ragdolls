@@ -319,7 +319,6 @@ MonoBehaviour:
   - {fileID: 1795736673}
   jointSpringsStrength: 9999
   jointSpringDamper: 1
-  debugMat: {fileID: 0}
   staticAnimRoot: {fileID: 794239742}
   limp: 1
   lockHipsToAnim: 1
@@ -4220,7 +4219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c3f8872ba488d8c40bb6933e959af147, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  prefabToSpawn: {fileID: 0}
+  prefabToSpawn: {fileID: 7421390061024119904, guid: 2a73d0d29faabd24ca6800c142fe3bf0, type: 3}
   numberOfInstances: 10
   maxOffset: 1
 --- !u!1 &1622533222

@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
@@ -26,7 +24,7 @@ public class Spawner : MonoBehaviour
         for (int i = 0; i < numberOfInstances; i++)
         {
             Vector3 spawnPosition = transform.position + Random.insideUnitSphere * maxOffset;
-            GameObject newObject = Instantiate(prefabToSpawn, spawnPosition, Quaternion.identity);
+            Instantiate(prefabToSpawn, spawnPosition, Quaternion.identity);
         }
     }
 }

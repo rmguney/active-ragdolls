@@ -1,8 +1,7 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
-public class Spawner3 : MonoBehaviour
+public class TimedSpawner : MonoBehaviour
 {
     [Header("Spawner Settings")]
     [Tooltip("Prefab of the object to be spawned")]
@@ -23,13 +22,13 @@ public class Spawner3 : MonoBehaviour
     {
         if (objectToSpawn == null)
         {
-            Debug.LogError("Spawner3: No object assigned to spawn.");
+            Debug.LogError("TimedSpawner: No object assigned to spawn.");
             return;
         }
 
         if (spawnPosition == null)
         {
-            Debug.LogError("Spawner3: No spawn position assigned. Defaulting to spawner's position.");
+            Debug.LogWarning("TimedSpawner: No spawn position assigned. Defaulting to spawner's position.");
             spawnPosition = transform;
         }
 

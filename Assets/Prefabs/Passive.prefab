@@ -2719,7 +2719,6 @@ MonoBehaviour:
   - {fileID: 3545728603516240277}
   jointSpringsStrength: 0
   jointSpringDamper: 0
-  debugMat: {fileID: 0}
   staticAnimRoot: {fileID: 1118471609957156701}
   limp: 1
   lockHipsToAnim: 0

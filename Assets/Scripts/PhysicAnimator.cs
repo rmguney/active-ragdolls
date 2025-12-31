@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class PhysicAnimator : MonoBehaviour
@@ -12,8 +10,6 @@ public class PhysicAnimator : MonoBehaviour
     public float jointSpringsStrength = 420;
     [Range(0.0f, 1000.0f)]
     public float jointSpringDamper = 1;
-    public float[,] initialJointSprings;
-    public Material debugMat;
     public Transform staticAnimRoot;
     public bool limp;
     bool showDEBUG = false;
@@ -21,15 +17,12 @@ public class PhysicAnimator : MonoBehaviour
 
     void Start()
     {
-        Transform[] initialaj = animBones;
-        ConfigurableJoint[] initialcj = cJoints;
         initialJointRots = new Quaternion[cJoints.Length];
         for (int i = 0; i < cJoints.Length; i++)
         {
             initialJointRots[i] = cJoints[i].transform.localRotation;
         }
 
-        initialJointSprings = new float[cJoints.Length, 2];
         SetJointSprings();
         ShowStaticAnimMesh(showDEBUG);
         LockPhysicsHipsToAnimHips(lockHipsToAnim);

@@ -4,5 +4,41 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/2.0.0 Mannequin Demo.unity
+    guid: 21a3beb680b1f43429dd06ec099ce31e
+  - enabled: 1
+    path: Assets/Scenes/1.0.0 Cat Spawner.unity
+    guid: d7cbecaffe6709448990646c55c209f8
+  - enabled: 1
+    path: Assets/Scenes/1.1.0 Cat Spawner Tweaked.unity
+    guid: 70ce580e433c43a43ad8dbac3f01e511
+  - enabled: 1
+    path: Assets/Scenes/1.2.0 Cat Ragdoll CopyMotion.unity
+    guid: 8ef2e6bf2a5068e4caaea386d40d4b9e
+  - enabled: 1
+    path: Assets/Scenes/1.2.1 Cat Ragdoll Rig Only.unity
+    guid: 9966ef544ce2f3048b0fc9ab83574929
+  - enabled: 1
+    path: Assets/Scenes/1.2.2 Cat Ragdoll Timed Spawner.unity
+    guid: dbf369c98f6d50b4685cc2d5756f251d
+  - enabled: 1
+    path: Assets/Scenes/1.3.0 Cat Ragdoll Isometric.unity
+    guid: f282f1a3f32e3604889cd05060d2a903
+  - enabled: 1
+    path: Assets/Scenes/2.1.0 Perf Active Ragdoll.unity
+    guid: 2215a1578d2b2374fa5dfdc5cda17725
+  - enabled: 1
+    path: Assets/Scenes/2.1.1 Perf Active Ragdoll No Anim.unity
+    guid: d9b49f07eaccb1146a07c337409fcbc7
+  - enabled: 1
+    path: Assets/Scenes/2.1.2 Perf Passive Ragdoll.unity
+    guid: ae6cb67b2a94aa34dbc251e3a79144e0
+  - enabled: 1
+    path: Assets/Scenes/2.1.3 Perf Animated Model.unity
+    guid: d0210b3c878357b4dbf254758c6bf48b
+  - enabled: 1
+    path: Assets/Scenes/2.1.4 Perf Plain Mesh.unity
+    guid: 93a24c1fee7bf7e48bb7198301665ebd
   m_configObjects: {}

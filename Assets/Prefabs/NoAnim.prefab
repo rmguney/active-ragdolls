@@ -83,7 +83,7 @@ SkinnedMeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 8950265562796933603, guid: b731d02b8e5ffa6428142ddc81d6f2fa, type: 3}
+  - {fileID: 8950265562796933603, guid: 26c48ae6dfe002247a8fbd7bdd6fd37a, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -108,7 +108,7 @@ SkinnedMeshRenderer:
   m_Quality: 0
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -3702037217650275473, guid: b731d02b8e5ffa6428142ddc81d6f2fa, type: 3}
+  m_Mesh: {fileID: -3702037217650275473, guid: 26c48ae6dfe002247a8fbd7bdd6fd37a, type: 3}
   m_Bones:
   - {fileID: 2621963724383024126}
   - {fileID: 7954843745084942235}
@@ -1844,7 +1844,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7156455505542370522}
   m_Enabled: 1
-  m_Avatar: {fileID: 9000000, guid: b731d02b8e5ffa6428142ddc81d6f2fa, type: 3}
+  m_Avatar: {fileID: 9000000, guid: 26c48ae6dfe002247a8fbd7bdd6fd37a, type: 3}
   m_Controller: {fileID: 0}
   m_CullingMode: 1
   m_UpdateMode: 0
