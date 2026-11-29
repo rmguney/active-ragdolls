@@ -1,3 +1,54 @@
+<div align="center">
+
+# Active Ragdolls
+
+**Humanoids that follow their animation through physics: they lean, stumble, trip, fall and get back up.**
+
+[![Unity 2022.3 LTS](https://img.shields.io/badge/Unity-2022.3_LTS-000?logo=unity)](ProjectSettings/ProjectVersion.txt)
+[![Unity 6](https://img.shields.io/badge/package-Unity_6_ready-000?logo=unity)](Packages/com.rmguney.activeragdoll/README.md)
+[![Package 0.3.0](https://img.shields.io/badge/com.rmguney.activeragdoll-0.3.0-2f6fde)](Packages/com.rmguney.activeragdoll/CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2f6fde)](LICENSE)
+
+<img src=".github/readme/demo-hits.gif" width="49%" alt="A hit reaction, then the sweeper trips the mannequin and it gets back up"> <img src=".github/readme/demo-run.gif" width="49%" alt="Running, a running jump and running up the stairs">
+
+</div>
+
+Refactored version. The original lives on the [`legacy`](https://github.com/rmguney/active-ragdolls/tree/legacy) branch; its README is [below](#original-readme).
+
+## What's new
+
+- **Package:** the old `PhysicAnimator` script is now [`com.rmguney.activeragdoll`](Packages/com.rmguney.activeragdoll/README.md): mass-independent joint muscles, a capped pull from the animated hips, and a builder that fits colliders to the mesh.
+- **Reactions:** directional hit reactions, tripping when the legs are swept, and animated get-ups from the back and the front.
+- **Feet:** foot IK keeps the feet on stairs and slopes.
+- **Tests:** play mode tests in the package and for the scene.
+- **Project:** one playground scene with a mannequin replaces the twelve course scenes. The performance numbers below were measured on the course version and have not been redone.
+
+## Quick start
+
+Open with **Unity 2022.3.62f3** (Built-in RP), load `Assets/Scenes/Playground.unity` and press Play.
+
+| Input | Action | Input | Action |
+| :-- | :-- | :-- | :-- |
+| WASD | Move | Left mouse | Throw a ball |
+| Shift / Ctrl | Sprint / walk | P / T | Push / stagger |
+| Space | Jump | F / G | Fall / get up |
+| Right mouse, wheel | Orbit, zoom | N / R | Spawn mannequins / respawn |
+| Tab | Slow motion | H | Hide the panel |
+
+Try the ramp and deck ahead, the stairs, the pendulum (left), the ankle-height sweeper (right), and the crates, balls and mannequins behind.
+
+## Credits and license
+
+Code: [MIT](LICENSE). Mannequin model, idle, face-down get-up and hit reactions: [Mixamo](https://www.mixamo.com) (Adobe's terms). Locomotion, jump and face-up get-up: Quaternius' [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) (CC0).
+
+<br>
+
+---
+
+<a id="original-readme"></a>
+
+<sub>Original README of the course version, as it was.</sub>
+
 # Active Ragdolls in Unity
 
 An implementation of active ragdolls in Unity, blending physics and animation for responsive character behavior. Developed as a term project for the CMPE585 class, dated 17 Apr 2024.
@@ -97,66 +148,66 @@ An **active ragdoll** uses rigidbody physics while following keyframe animations
 
 Each limb was manually rigged (Figure 1), and components were added to support simulation (Figure 2):
 
-![image](ReadmeAssets/image.png)  
+![image](.github/readme/image.png)  
 Figure 1: Rigged limbs with their custom colliders
 
-![image](ReadmeAssets/image-1.png)  
+![image](.github/readme/image-1.png)  
 Figure 2: Added components on spine part
 
 Each limb was assigned a proportionate mass using Rigidbodies (Figure 3), and colliders were configured to match limb shapes (Figure 4):
 
-![image](ReadmeAssets/image-2.png)  
+![image](.github/readme/image-2.png)  
 Figure 3: Rigidbody controlling mass
 
-![image](ReadmeAssets/image-3.png)  
+![image](.github/readme/image-3.png)  
 Figure 4: Capsule collider of a limb
 
 Joint settings (Figure 5) were essential. Spring values and motion constraints maintained the body's cohesion. Low spring values = floppy (Figure 6). High = stiff.
 
-![image](ReadmeAssets/image-4.png)  
+![image](.github/readme/image-4.png)  
 Figure 5: Configurable joint of a limb
 
-![image](ReadmeAssets/gif-1.gif)  
+![image](.github/readme/gif-1.gif)  
 Figure 6: Low spring values causing ragdoll-like collapse
 
 Animation was introduced by syncing the ragdoll with a static animation model using a script (Figures 7 and 8):
 
-![image](ReadmeAssets/gif-2.gif)  
+![image](.github/readme/gif-2.gif)  
 Figure 7: Jiggle physics on an unanimated mesh next to our animation target
 
-![image](ReadmeAssets/gif-3.gif)  
+![image](.github/readme/gif-3.gif)  
 Figure 8: Physics mesh copying animation from the target and blending both
 
 To better showcase limb behavior, the model was replaced with a mannequin. A side-by-side comparison was created with and without active ragdoll physics (Figure 9):
 
-![image](ReadmeAssets/gif-4.gif)  
+![image](.github/readme/gif-4.gif)  
 Figure 9: Active ragdoll passing limbo; static model fails and falls
 
 ### Performance Tests & Conclusions
 
 A new test scene was built (Figure 10) to measure performance under 5 configurations, with identical conditions (spawn interval: 0.5s, total: 100). Metrics: memory usage, FPS, CPU load.
 
-![image](ReadmeAssets/gif-5.gif)  
+![image](.github/readme/gif-5.gif)  
 Figure 10: Performance test platform
 
 #### Test 1: Active Ragdolls
-![image](ReadmeAssets/image-5.png)  
+![image](.github/readme/image-5.png)  
 Figure 11: Performance graph of active ragdolls
 
 #### Test 2: Active Ragdolls Without Animations
-![image](ReadmeAssets/image-6.png)  
+![image](.github/readme/image-6.png)  
 Figure 12: Performance graph of active ragdolls without animations
 
 #### Test 3: Passive Ragdolls
-![image](ReadmeAssets/image-7.png)  
+![image](.github/readme/image-7.png)  
 Figure 13: Performance graph of passive ragdolls
 
 #### Test 4: Animated Model Without Ragdoll Physics
-![image](ReadmeAssets/image-8.png)  
+![image](.github/readme/image-8.png)  
 Figure 14: Performance graph of animated model without ragdoll physics
 
 #### Test 5: Plain Mesh
-![image](ReadmeAssets/image-9.png)  
+![image](.github/readme/image-9.png)  
 Figure 15: Performance graph of plain mesh
 
 #### Performance Summary
@@ -177,5 +228,5 @@ Figure 16: Summary Table
 
 Test 1 consumed the most resources due to full animation + physics blending. Test 5 (plain mesh) was the baseline. Surprisingly, passive ragdolls (Test 3) were heavier than active ragdolls without animations (Test 2), likely due to higher collision calculations.
 
-![image](ReadmeAssets/image-10.png)  
+![image](.github/readme/image-10.png)  
 Figure 17: Performance comparison graphs

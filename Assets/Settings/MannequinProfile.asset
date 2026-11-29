@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd908a1d5def7c1498fe1a69e22da75c, type: 3}
+  m_Name: MannequinProfile
+  m_EditorClassIdentifier: 
+  muscleFrequency: 8
+  muscleDampingRatio: 1
+  inertiaCompensation: 1
+  maxInertiaCompensation: 30
+  stanceSupport: 1
+  maxSupportCompensation: 80
+  muscleGravityCompensation: 1
+  velocityFeedForward: 1
+  pinFrequency: 4
+  pinDampingRatio: 1
+  maxPinAcceleration: 3
+  hipsPinCarriesBody: 1
+  hipsPinSpread: 0.5
+  supportDistance: 0.45
+  supportLossTime: 0.2
+  balanceLossStart: 0.2
+  balanceLossFall: 0.5
+  maxUnbalancedTime: 1.5
+  balanceRecoverTime: 0.6
+  legHitUnpinsHips: 0.7
+  hipsGravityCompensation: 0
+  maxPinAngularAcceleration: 600
+  balance: 1
+  maxBalanceCompensation: 100
+  groups:
+  - group: 0
+    muscle: 1
+    stiffness: 1
+    damping: 1
+    pinPosition: 1
+    pinRotation: 1
+  - group: 1
+    muscle: 1
+    stiffness: 0.5
+    damping: 0.5
+    pinPosition: 0
+    pinRotation: 0
+  - group: 2
+    muscle: 1
+    stiffness: 0.5
+    damping: 0.5
+    pinPosition: 0
+    pinRotation: 0
+  - group: 3
+    muscle: 1
+    stiffness: 0.7
+    damping: 0.6
+    pinPosition: 0
+    pinRotation: 0
+  - group: 4
+    muscle: 1
+    stiffness: 0.7
+    damping: 0.7
+    pinPosition: 0
+    pinRotation: 0
+  - group: 5
+    muscle: 1
+    stiffness: 1
+    damping: 1
+    pinPosition: 0
+    pinRotation: 0
+  - group: 6
+    muscle: 1
+    stiffness: 1
+    damping: 1
+    pinPosition: 0
+    pinRotation: 0
+  boneOverrides: []
+  solverIterations: 12
+  solverVelocityIterations: 6
+  maxAngularVelocity: 20
+  maxDepenetrationVelocity: 3
+  minInertiaRadius: 0.04
+  interpolation: 1
+  ignoreSelfCollisions: 1
+  forceAnimatePhysics: 1
+  cullInvisibleMapping: 1
+  bodyFriction: 0.6
+  footFriction: 1
+  footSlip: 1
+  footSlipDistance: 0.12
+  footSlipFriction: 0.05
+  footSlipMaxSpeed: 0.5
+  teleportDistance: 1.5
+  impactLayers:
+    serializedVersion: 2
+    m_Bits: 4294966783
+  ignoreSupportContacts: 1
+  hitDeadZone: 1
+  hitResistance: 6
+  unpinFalloff: 0.5
+  hitMuscleLoss: 0.3
+  regainRate: 0.8
+  staggerSpeed: 0.4
+  knockDownSpeed: 1.6
+  knockOutDistance: 0.6
+  knockOutTime: 0.2
+  recoverDistance: 0.25
+  fallAngle: 60
+  staggerDuration: 0.7
+  staggerPinWeight: 0.6
+  staggerFollowRate: 5
+  staggerFromFrontState: HitFromFront
+  staggerFromBackState: HitFromBack
+  staggerFromLeftState: HitFromLeft
+  staggerFromRightState: HitFromRight
+  staggerMuscleWeight: 0.8
+  fallenMuscleWeight: 0.08
+  weightBlendTime: 0.15
+  autoGetUp: 1
+  minFallenTime: 1.2
+  maxFallenTime: 6
+  settledSpeed: 0.3
+  settleTime: 0.4
+  getUpMuscleTime: 0.8
+  getUpDuration: 1.8
+  getUpCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  getUpAssist: 1
+  getUpMaxAcceleration: 1.4
+  getUpTimeout: 2
+  teleportAfterFailedGetUps: 2
+  getUpAssistFade: 0.6
+  getUpClipBlend: 0.3
+  getUpProneState: GetUpProne
+  getUpSupineState: GetUp
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 1

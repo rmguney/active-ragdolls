@@ -1,0 +1,11 @@
+{
+  "name": "com.rmguney.activeragdoll",
+  "version": "0.3.0",
+  "displayName": "Active Ragdolls",
+  "description": "Physics ragdolls that follow an animated humanoid: joint muscles, a hips constraint to the animation, stagger/fall/get-up states, a mesh-fitting ragdoll builder and play mode tests.",
+  "unity": "2022.3",
+  "keywords": ["ragdoll", "physics", "animation", "active ragdoll", "humanoid"],
+  "author": { "name": "rmguney", "url": "https://github.com/rmguney" },
+  "license": "MIT",
+  "dependencies": {}
+}
